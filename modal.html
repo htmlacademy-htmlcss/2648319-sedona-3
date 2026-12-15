@@ -175,13 +175,13 @@
       <form class="search-form" action="https://echo.htmlacademy.ru/" method="post">
         <label class="form-label form-label-date" for="arrival-date">Дата Заезда:</label>
         <div class="field-group">
-          <input class="field field-date" type="text" id="arrival-date" value="27 апреля 2020" placeholder="Укажите дату" required>
+          <input class="field field-date" type="text" id="arrival-date" name="arrival-date" placeholder="Укажите дату" required>
           <span class="field-message field-message-error">Мы не можем отправить вас в прошлое.</span>
         </div>
 
         <label class="form-label form-label-date" for="departure-date">Дата Выезда:</label>
         <div class="field-group">
-          <input class="field field-date" type="text" id="departure-date" value="1 сентября 2023" placeholder="Укажите дату" required>
+          <input class="field field-date" type="text" id="departure-date" name="departure-date" placeholder="Укажите дату" required>
           <span class="field-message">На эти даты есть свободные номера. Пока есть.</span>
         </div>
 
@@ -192,7 +192,7 @@
               <path d="M0 0L0 2L14 2V0L0 0Z" fill="currentColor" fill-opacity="0.3"/>
             </svg>
           </button>
-          <input class="field field-number" type="number" id="adults-count" value="2" min="1" required>
+          <input class="field field-number" type="number" id="adults-count" name="adults" value="2" min="1" required>
           <button class="counter-btn" type="button" aria-label="Увеличить количество взрослых">
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M14 6H8V0H6V6H0V8H6V14H8V8H14V6Z" fill="currentColor" fill-opacity="0.3"/>
@@ -220,7 +220,7 @@
               <path d="M0 0L0 2L14 2V0L0 0Z" fill="currentColor" fill-opacity="0.3"/>
             </svg>
           </button>
-          <input class="field field-number" type="number" id="children-count" value="2" min="0" required>
+          <input class="field field-number" type="number" id="children-count" name="children" value="2" min="0" required>
           <button class="counter-btn" type="button" aria-label="Увеличить количество детей">
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M14 6H8V0H6V6H0V8H6V14H8V8H14V6Z" fill="currentColor" fill-opacity="0.3"/>

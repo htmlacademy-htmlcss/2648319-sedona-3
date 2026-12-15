@@ -75,6 +75,7 @@ body {
   font-size: 30px;
   line-height: 36px;
   text-transform: uppercase;
+  color: #000000;
 }
 
 /* Header */
@@ -301,6 +302,7 @@ background-color: rgba(131, 179, 211, 0.122);
   text-transform: uppercase;
   margin-bottom: 61px;
   max-width: 175px;
+  color: #000000;
 }
 
 .advantages-list-title::after {
@@ -328,6 +330,10 @@ background-color: rgba(131, 179, 211, 0.122);
 }
 
 .advantages-item-container .advantages-list-text {
+  color: #ffffff;
+}
+
+.advantages-item-container .advantages-list-title {
   color: #ffffff;
 }
 
@@ -650,6 +656,7 @@ background-color: rgba(131, 179, 211, 0.122);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
+  background-color: #657a99;
   padding: 35px 70px 70px 70px;
 }
 
@@ -1022,6 +1029,8 @@ background-color: rgba(131, 179, 211, 0.122);
   line-height: 36px;
   text-transform: uppercase;
   padding-top: 8px;
+  max-width: 338px;
+  color: #000000;
 }
 
 .select-control {
@@ -1225,7 +1234,7 @@ background-color: rgba(131, 179, 211, 0.122);
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  width: 60px;
+  min-width: 60px;
   height: 60px;
   padding: 0 10px;
   font-weight: 700;
